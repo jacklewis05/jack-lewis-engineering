@@ -80,13 +80,13 @@ export const EXPERIENCE = [
   {
     id: "gizmologists",
     org: "Gizmologists, UVA",
-    role: "Mechanical Lead",
+    role: "President, formerly Mechanical Lead",
     dates: "Aug 2024 — Present",
     tag: "Mechatronics / Leadership",
     summary:
-      "Leading mechanical design for a 15-member team building small mechatronic projects.",
+      "Leading a 30-member team building small mechatronic projects.",
     details: [
-      "Lead mechanical design and CAD organization for a 15-member multidisciplinary team focused on small mechatronic projects.",
+      "Lead a 30-member multidisciplinary team building small mechatronic projects, after leading its mechanical design and CAD organization.",
       "Designed and built a clock with a gantry, stepper motors, and a servo-driven stylus that writes the time on pressure-sensitive boards, using an Arduino and C/C++.",
       "Train new members in SolidWorks, prototyping, and mechanical design practices to increase participation in club projects.",
     ],
